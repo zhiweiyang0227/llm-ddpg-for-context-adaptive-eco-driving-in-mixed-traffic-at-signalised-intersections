@@ -1,0 +1,19 @@
+{
+  "checkpoint": "models/llm/model_yzw2026_4.001_CA_3_ep600.ckpt",
+  "episodes": 246,
+  "environment": {
+    "CA_STRONG_RT": "1.0",
+    "CA_STRONG_S_S": "2.5",
+    "CA_STRONG_CRITICAL_HDW_TTC": "2.5",
+    "CA_STRONG_S_STOP": "1.5",
+    "CA_WEAK_RT": "0.5",
+    "CA_WEAK_S_S": "0.5",
+    "CA_WEAK_CRITICAL_HDW_TTC": "1.2",
+    "CA_WEAK_S_STOP": "0.5",
+    "LLM_TEMPERATURE": "0.7",
+    "TEST_DATA_SOURCE": "Cent1",
+    "TEST_SEED": "3",
+    "LOCAL_LLM_MAX_NEW_TOKENS": "1024",
+    "LLM_FAIL_FAST": "false"
+  }
+}

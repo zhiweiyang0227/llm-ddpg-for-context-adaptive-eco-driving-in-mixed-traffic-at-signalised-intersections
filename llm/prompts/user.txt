@@ -1,0 +1,29 @@
+Current driving state:
+- Ego speed: {speed} m/s
+- Ego acceleration: {acceleration} m/s^2
+- Distance to leader: {gap} m
+- Relative speed: {relative_speed} m/s
+- Time headway: {time_headway} s
+- Distance to traffic light: {signal_distance} m
+- Traffic light phase: {signal_phase}
+- Time to signal change: {time_to_signal_change} s
+
+Derived key indicators:
+- Time-to-collision (TTC): {ttc}
+- Time to stop line (TTS): {tts}
+- dominant constraint: {dominant_constraint}
+
+Recent trajectory summary:
+- gap trend: {gap_trend}
+- speed trend: {speed_trend}
+- relative motion: {relative_motion}
+- dominant constraint: {dominant_constraint}
+- leader behavior: {leader_behavior}
+
+Historical observations (0.4 s apart, oldest first):
+- sampled speed: {sampled_speed}
+- sampled gap: {sampled_gap}
+- sampled relative_speed: {sampled_relative_speed}
+- sampled distance_to_signal: {sampled_signal_distance}
+- sampled action: {sampled_action}
+

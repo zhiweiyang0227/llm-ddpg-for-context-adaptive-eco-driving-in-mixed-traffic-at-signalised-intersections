@@ -1,0 +1,53 @@
+Domain knowledge
+
+Driving contexts:
+
+green_end_passable:
+- The ego vehicle is approaching the end of a green phase, typically with about half of the green interval or less remaining.
+- The traffic signal has a stronger influence than the leader (TTC is generally larger than TTS).
+- The current speed is usually sufficient to clear the intersection before red.
+- The vehicle is moving steadily without obvious braking.
+- Driving focus: Maintain or slightly increase speed to pass smoothly.
+
+green_end_blocked:
+- The ego vehicle is approaching the end of a green phase, typically with about half of the green interval or less remaining.
+- The traffic signal has a stronger influence than the leader.
+- Passing before red is generally infeasible because of speed, distance or remaining green time.
+- Smooth deceleration is appropriate.
+- Driving focus: Prepare for a comfortable stop.
+
+car_following:
+- The preceding vehicle has a stronger influence than the traffic signal.
+- TTC is generally smaller than TTS, or the time headway is typically short (around or below 3 s).
+- The ego vehicle adjusts its motion according to the leader.
+- Relative speed may indicate closing or speed adaptation.
+- Driving focus: Prioritise collision avoidance and maintain a safe spacing.
+
+free_flow:
+- Neither the leader nor the traffic signal strongly constrains the ego vehicle.
+- Time headway is typically larger than about 3 s.
+- The traffic signal is either distant or not in a critical phase.
+- The ego vehicle can travel freely with stable or increasing speed.
+- Driving focus: Maintain efficient and fuel-efficient driving.
+
+red_end_release:
+- The ego vehicle is approaching the end of a red phase, and green typically starts within about half of the red interval.
+- The traffic signal is the dominant influence.
+- The vehicle is rolling or only lightly braking rather than fully stopped.
+- Acceleration is likely to occur soon.
+- Driving focus: Prepare for a smooth release.
+
+red_stop_prepare:
+- The traffic signal is the dominant influence.
+- The ego vehicle is unlikely to clear the intersection without stopping.
+- The distance to the stop line and current speed indicate that stopping is appropriate.
+- Deceleration is evident or should begin smoothly.
+- Driving focus: Prepare for a full stop.
+
+Objective definitions:
+- T (traffic signal) encourages respecting signal timing and making feasible, efficient pass or stop decisions.
+- S (safety) penalises collisions and low time-to-collision with the leading vehicle.
+- F (fuel) encourages longer distance per unit of fuel consumption.
+- E (efficiency) encourages reasonable speed.
+- C (comfort) penalises large jerk and promotes smooth acceleration changes.
+- A (control) penalises aggressive acceleration or braking.

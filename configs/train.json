@@ -1,0 +1,16 @@
+{
+  "LLM_FAIL_FAST": "false",
+  "LLM_TEMPERATURE": "0.7",
+  "LOCAL_LLM_MAX_NEW_TOKENS": "1024",
+  "PYTHONHASHSEED": "3",
+  "RL_ACTOR_LR_AFTER": "0.0001",
+  "RL_ACTOR_LR_SWITCH_EP": "-1",
+  "RL_CHECKPOINT_INTERVAL": "100",
+  "RL_CRITIC_GRAD_CLIP_NORM": "0",
+  "RL_CRITIC_LOSS": "huber",
+  "RL_HUBER_DELTA": "1",
+  "RL_LR_A": "0.0001",
+  "RL_LR_C": "0.0005",
+  "RL_POLICY_DELAY": "2",
+  "RL_RUN_LABEL": "seed4_B_low_lr_huber1_delay2"
+}
