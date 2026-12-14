@@ -29,7 +29,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('mode',choices=('train','test','generalisation'))
     parser.add_argument('--method',choices=('llm',),default='llm')
-    parser.add_argument('--assets',type=Path,default=ROOT,help='Directory containing data/replay (defaults to the repository)')
+    parser.add_argument('--assets',type=Path,default=ROOT,help='Directory containing data/ (defaults to the repository)')
     parser.add_argument('--out',type=Path,required=True,help='A new run directory')
     parser.add_argument('--checkpoint',type=Path,help='TensorFlow checkpoint prefix for evaluation')
     parser.add_argument('--device',default='-1',help='CUDA device index, or -1 for CPU')
@@ -70,7 +70,10 @@ def main():
     copytree(ROOT/'llm',package_dir)
     evaluation_inputs = {'mat': 'testSet.mat', 'cent1': 'Cent1/CF_pairs.mat'}
     dataset = 'trainSet.mat' if train else evaluation_inputs[env.get('TEST_DATA_SOURCE', 'mat').lower()]
-    link(assets/'data/replay'/dataset,package_dir/dataset)
+    dataset_path = assets/'data'/dataset
+    if assets != ROOT and not dataset_path.is_file():
+        dataset_path = assets/'data'/'replay'/dataset
+    link(dataset_path,package_dir/dataset)
     if args.prepare_only:
         print(runtime)
         return

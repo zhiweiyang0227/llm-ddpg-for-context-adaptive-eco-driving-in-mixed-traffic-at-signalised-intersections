@@ -2,7 +2,7 @@
 
 Code for *Context-adaptive eco-driving in mixed traffic at signalised intersections* by Zhiwei Yang and Man-On Pun.
 
-The repository includes the replay data, the DDPG checkpoint and the Qwen LoRA adapter. Run the commands below from the repository root.
+The repository includes the replay datasets in `data/`, the DDPG checkpoint and the Qwen LoRA adapter. Run the commands below from the repository root.
 
 ## Serve Qwen
 

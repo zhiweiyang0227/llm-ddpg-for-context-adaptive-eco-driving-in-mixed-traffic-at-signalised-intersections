@@ -6,9 +6,9 @@ runs/
 *.log
 *.zip
 *.mat
-!data/replay/trainSet.mat
-!data/replay/testSet.mat
-!data/replay/Cent1/CF_pairs.mat
+!data/trainSet.mat
+!data/testSet.mat
+!data/Cent1/CF_pairs.mat
 *.npz
 *.pt
 *.ckpt*
